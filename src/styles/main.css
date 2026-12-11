@@ -1,0 +1,137 @@
+:root {
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  color: #d9dde0;
+  background: #050708;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  background: #050708;
+}
+
+button {
+  font: inherit;
+  letter-spacing: 0;
+}
+
+.login-page,
+.callback-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #050708;
+}
+
+.login-position {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 430px;
+  height: 540px;
+}
+
+.login-mount,
+.auth-iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.auth-iframe {
+  display: block;
+  border: 0;
+  background: transparent;
+}
+
+.auth-message {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  left: 12px;
+  z-index: 2;
+  margin: 0;
+  padding: 10px 12px;
+  color: #ff9b8f;
+  border: 1px solid #63322e;
+  background: #261210;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.callback-page > .auth-message {
+  top: 16px;
+  right: 16px;
+  left: auto;
+  width: min(430px, calc(100vw - 32px));
+}
+
+.session-state {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #d9dde0;
+  font-size: 13px;
+}
+
+.session-state strong {
+  color: #4fc48a;
+  font-size: 13px;
+}
+
+.system-switch-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px;
+  font-size: 14px;
+}
+
+.system-switch-links a {
+  color: #f0c400;
+  text-decoration: none;
+}
+
+.system-switch-links a:hover {
+  color: #ffdc31;
+  text-decoration: underline;
+}
+
+.system-switch-links a:focus-visible {
+  outline: 1px solid #f0c400;
+  outline-offset: 4px;
+}
+
+.session-state button {
+  padding: 0;
+  color: #f0c400;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.session-state button:hover,
+.session-state button:focus-visible {
+  color: #ffdc31;
+  outline: none;
+}
+
+@media (max-width: 480px) {
+  .login-position {
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 540px;
+  }
+}
